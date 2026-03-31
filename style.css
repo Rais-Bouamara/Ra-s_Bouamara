@@ -1,6 +1,33 @@
-
+/*commande universel*/
 *{
     padding: 0;
     margin: 0;
     box-sizing: border-box;
+}
+h1{
+    color: #E51E35;
+    font-size: 50px;
+}
+li{
+    font-weight: 600;
+}
+
+/*classe couleur*/
+.bleu{
+    color: #355872;
+}
+.bg-color{
+    background-color: #C3CC9B;
+}
+.bg-red{
+    background-color: #FFD7D7;
+}
+.em-lyon{
+    background-color: #E51E35;
+}
+.txtred{
+    color: #FFD7D7;
+}
+.txtem-lyon{
+    color: #E51E35;
 }
